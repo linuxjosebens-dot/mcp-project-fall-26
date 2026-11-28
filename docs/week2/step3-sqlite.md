@@ -51,7 +51,7 @@ repository root:
 macOS/Linux:
 
 ```sh
-.venv/bin/python -m sqlite3 "file:data/mock_emails.db?mode=ro"
+xff
 ```
 
 Windows (PowerShell):
